@@ -8,7 +8,10 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     sourcemap: false,
-    rollupOptions: { output: { manualChunks: { vendor: ['react', 'react-dom'], recharts: ['recharts'] } } },
+    rollupOptions: {
+      input: { main: 'index.html', questions: 'questions/index.html' },
+      output: { manualChunks: { vendor: ['react', 'react-dom'], recharts: ['recharts'] } },
+    },
   },
   test: { environment: 'node', include: ['src/**/*.test.ts'] },
 })

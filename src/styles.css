@@ -85,6 +85,7 @@ small, .small { font-size: 0.875rem; }
 }
 .masthead .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem 0; flex-wrap: wrap; }
 .brand { font-family: var(--font-serif); font-size: 1.05rem; letter-spacing: .01em; }
+.brand-link { color: var(--ink); text-decoration: none; }
 .brand .kicker { display: block; font-family: var(--font-sans); font-size: .7rem; text-transform: uppercase; letter-spacing: .14em; color: var(--ink-3); }
 .nav { display: flex; gap: .15rem .9rem; flex-wrap: wrap; font-size: .85rem; }
 .nav a { color: var(--ink-2); text-decoration: none; padding: .2rem 0; border-bottom: 1px solid transparent; }
@@ -99,6 +100,18 @@ small, .small { font-size: 0.875rem; }
 .hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: end; }
 @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 2rem; } }
 .disclaimer { font-size: .8rem; color: var(--ink-3); border-left: 2px solid var(--rule); padding-left: .75rem; margin-top: 1.5rem; }
+
+.lead-question { padding: clamp(2rem, 5vw, 3.5rem) 0; background: var(--surface-2); border-bottom: 1px solid var(--rule); }
+.lead-question .num-label, .questions-page .num-label { display: block; font-family: var(--font-mono); font-size: .75rem; color: var(--ink-3); letter-spacing: .08em; text-transform: uppercase; margin-bottom: .65rem; }
+.lead-question h2 { max-width: 30ch; font-size: clamp(1.6rem, 3.5vw, 2.5rem); }
+.lead-question > .wrap > p { margin-top: 1rem; color: var(--ink-2); font-family: var(--font-serif); font-size: 1.05rem; }
+.question-links { display: flex; align-items: baseline; gap: .75rem 1.5rem; flex-wrap: wrap; }
+.question-cta { font-weight: 600; }
+.source-links, .question-sources { color: var(--ink-3); font-size: .78rem; }
+.questions-page { padding: clamp(2.5rem, 7vw, 5rem) 0; }
+.questions-page .section-head { margin-bottom: 2.5rem; }
+.questions-page .section-head h1 { max-width: 20ch; }
+.questions-page .q-list h2 { font-size: 1.2rem; margin-bottom: .4rem; }
 
 .section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; border-bottom: 1px solid var(--rule-soft); scroll-margin-top: 4.5rem; }
 .section-head { display: grid; grid-template-columns: 1fr; gap: .5rem; margin-bottom: 1.75rem; }
@@ -171,6 +184,7 @@ table.data td.flag { color: var(--ink-3); font-style: italic; }
 .q-list li::before { counter-increment: q; content: counter(q, decimal-leading-zero); font-family: var(--font-mono); color: var(--ink-3); font-size: .85rem; padding-top: .25rem; }
 .q-list h3 { font-size: 1.15rem; margin-bottom: .35rem; }
 .q-list p { font-size: .92rem; color: var(--ink-2); margin: 0; }
+.q-list .question-sources { margin-top: .65rem; font-size: .78rem; }
 .scope-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 @media (max-width: 720px) { .scope-grid { grid-template-columns: 1fr; } }
 .scope-card { background: var(--surface); border: 1px solid var(--rule); padding: 1.25rem; }

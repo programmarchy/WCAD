@@ -6,8 +6,10 @@ data. Not affiliated with WCAD.*
 
 The site leads with the 2025 protest increase (+23.5%), immediately adds the nuance
 (agent filings, the Agent Portal channel shift, what the data cannot say about causes),
-then covers hearings, 28 years of certified values, the ratio study, oversight questions
-a director could ask, the board's legal scope, and a full methodology with sources.
+and features a campaign question about publishing dated, current-year snapshots of protest
+outcomes. A dedicated `/questions/` page collects every oversight question. The brief then
+covers hearings, 28 years of certified values, the ratio study, the board's legal scope,
+and a full methodology with sources.
 
 ## Architecture
 
@@ -25,6 +27,7 @@ dashboard/
 ├── data/wcad.duckdb          # generated DuckDB database (not committed)
 ├── data/staging/             # generated intermediate CSVs (not committed)
 ├── public/data/*.json        # generated artifacts read by the frontend (committed)
+├── questions/index.html      # second static entry point for campaign questions
 ├── src/                      # React 19 + Vite 7 + Recharts 3 static frontend (TypeScript)
 └── dist/                     # production build output
 ```

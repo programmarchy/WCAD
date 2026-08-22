@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { loadBrief, type Brief } from './lib/data'
 import { Hero } from './sections/Hero'
+import { LeadQuestion } from './sections/LeadQuestion'
 import { ProtestWorkload } from './sections/ProtestWorkload'
 import { WhoFiled } from './sections/WhoFiled'
 import { Channels } from './sections/Channels'
@@ -37,6 +38,7 @@ export default function App() {
         {brief && (
           <>
             <ErrorBoundary name="Summary"><Hero brief={brief} /></ErrorBoundary>
+            <LeadQuestion />
             <ErrorBoundary name="Workload"><ProtestWorkload brief={brief} /></ErrorBoundary>
             <ErrorBoundary name="Who filed"><WhoFiled brief={brief} /></ErrorBoundary>
             <ErrorBoundary name="Channels"><Channels brief={brief} /></ErrorBoundary>
