@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+data/wcad.duckdb
+data/staging/
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+.DS_Store
+coverage/

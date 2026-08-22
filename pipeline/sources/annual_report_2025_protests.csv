@@ -1,0 +1,87 @@
+metric_key,metric_label,year,value,source_page,source_table
+notices,Appraisal notices mailed,2021,255080,23,General Appeal Statistics
+notices,Appraisal notices mailed,2022,272015,23,General Appeal Statistics
+notices,Appraisal notices mailed,2023,287755,23,General Appeal Statistics
+notices,Appraisal notices mailed,2024,294958,23,General Appeal Statistics
+notices,Appraisal notices mailed,2025,297248,23,General Appeal Statistics
+total_protests,Total protests,2021,63220,23,General Appeal Statistics
+total_protests,Total protests,2022,80512,23,General Appeal Statistics
+total_protests,Total protests,2023,79560,23,General Appeal Statistics
+total_protests,Total protests,2024,86190,23,General Appeal Statistics
+total_protests,Total protests,2025,106418,23,General Appeal Statistics
+owner_filed,Protests filed by property owners,2021,25280,23,Protest by Appellant Type
+owner_filed,Protests filed by property owners,2022,30834,23,Protest by Appellant Type
+owner_filed,Protests filed by property owners,2023,22113,23,Protest by Appellant Type
+owner_filed,Protests filed by property owners,2024,18888,23,Protest by Appellant Type
+owner_filed,Protests filed by property owners,2025,23624,23,Protest by Appellant Type
+agent_filed,Protests filed by tax agents,2021,37940,23,Protest by Appellant Type
+agent_filed,Protests filed by tax agents,2022,49678,23,Protest by Appellant Type
+agent_filed,Protests filed by tax agents,2023,57447,23,Protest by Appellant Type
+agent_filed,Protests filed by tax agents,2024,67302,23,Protest by Appellant Type
+agent_filed,Protests filed by tax agents,2025,82794,23,Protest by Appellant Type
+residential,Residential,2021,46966,23,Protest By Property Type
+residential,Residential,2022,61633,23,Protest By Property Type
+residential,Residential,2023,57888,23,Protest By Property Type
+residential,Residential,2024,63987,23,Protest By Property Type
+residential,Residential,2025,84459,23,Protest By Property Type
+commercial,Commercial,2021,4321,23,Protest By Property Type
+commercial,Commercial,2022,4692,23,Protest By Property Type
+commercial,Commercial,2023,5528,23,Protest By Property Type
+commercial,Commercial,2024,5824,23,Protest By Property Type
+commercial,Commercial,2025,6123,23,Protest By Property Type
+bpp,Business personal property,2021,2611,23,Protest By Property Type
+bpp,Business personal property,2022,2648,23,Protest By Property Type
+bpp,Business personal property,2023,2521,23,Protest By Property Type
+bpp,Business personal property,2024,3107,23,Protest By Property Type
+bpp,Business personal property,2025,3028,23,Protest By Property Type
+land,Land,2021,9202,23,Protest By Property Type
+land,Land,2022,11327,23,Protest By Property Type
+land,Land,2023,13353,23,Protest By Property Type
+land,Land,2024,12950,23,Protest By Property Type
+land,Land,2025,12314,23,Protest By Property Type
+agricultural,Agricultural,2021,93,23,Protest By Property Type
+agricultural,Agricultural,2022,160,23,Protest By Property Type
+agricultural,Agricultural,2023,201,23,Protest By Property Type
+agricultural,Agricultural,2024,272,23,Protest By Property Type
+agricultural,Agricultural,2025,436,23,Protest By Property Type
+exemptions,Exemptions,2021,27,23,Protest By Property Type
+exemptions,Exemptions,2022,52,23,Protest By Property Type
+exemptions,Exemptions,2023,69,23,Protest By Property Type
+exemptions,Exemptions,2024,50,23,Protest By Property Type
+exemptions,Exemptions,2025,58,23,Protest By Property Type
+informal_hearings,Informal hearings,2021,48062,23,Scheduling
+informal_hearings,Informal hearings,2022,57648,23,Scheduling
+informal_hearings,Informal hearings,2023,59545,23,Scheduling
+informal_hearings,Informal hearings,2024,64846,23,Scheduling
+informal_hearings,Informal hearings,2025,82163,23,Scheduling
+arb_hearings,ARB hearings,2021,3488,24,Appraisal Review Board (ARB)
+arb_hearings,ARB hearings,2022,6735,24,Appraisal Review Board (ARB)
+arb_hearings,ARB hearings,2023,2523,24,Appraisal Review Board (ARB)
+arb_hearings,ARB hearings,2024,2505,24,Appraisal Review Board (ARB)
+arb_hearings,ARB hearings,2025,5283,24,Appraisal Review Board (ARB)
+arb_value_change,ARB value change,2021,1880,24,Appraisal Review Board (ARB)
+arb_value_change,ARB value change,2022,3786,24,Appraisal Review Board (ARB)
+arb_value_change,ARB value change,2023,1498,24,Appraisal Review Board (ARB)
+arb_value_change,ARB value change,2024,1038,24,Appraisal Review Board (ARB)
+arb_value_change,ARB value change,2025,2414,24,Appraisal Review Board (ARB)
+arb_no_change,ARB dismissals / no value change,2021,1608,24,Appraisal Review Board (ARB)
+arb_no_change,ARB dismissals / no value change,2022,2949,24,Appraisal Review Board (ARB)
+arb_no_change,ARB dismissals / no value change,2023,1025,24,Appraisal Review Board (ARB)
+arb_no_change,ARB dismissals / no value change,2024,1467,24,Appraisal Review Board (ARB)
+arb_no_change,ARB dismissals / no value change,2025,2862,24,Appraisal Review Board (ARB)
+non_online,Non-online protests,2021,42355,25,Property Appeals Results
+non_online,Non-online protests,2022,55900,25,Property Appeals Results
+non_online,Non-online protests,2023,62531,25,Property Appeals Results
+non_online,Non-online protests,2024,71058,25,Property Appeals Results
+non_online,Non-online protests,2025,46802,25,Property Appeals Results
+online,Online protests,2021,19332,25,Property Appeals Results
+online,Online protests,2022,21496,25,Property Appeals Results
+online,Online protests,2023,15118,25,Property Appeals Results
+online,Online protests,2024,12362,25,Property Appeals Results
+online,Online protests,2025,56691,25,Property Appeals Results
+settlement_offers,Settlement offers (accepted online),2021,1533,25,Property Appeals Results
+settlement_offers,Settlement offers (accepted online),2022,3116,25,Property Appeals Results
+settlement_offers,Settlement offers (accepted online),2023,1911,25,Property Appeals Results
+settlement_offers,Settlement offers (accepted online),2024,2770,25,Property Appeals Results
+settlement_offers,Settlement offers (accepted online),2025,2925,25,Property Appeals Results
+agent_portal_filings,Protests filed via Agent Portal site,2025,40506,26,Website Statistics

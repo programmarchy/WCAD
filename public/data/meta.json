@@ -1,0 +1,254 @@
+{
+ "generated_at": "2026-08-21T23:28:42+00:00",
+ "provenance": {
+  "source_id": "pipeline",
+  "note": "Build metadata."
+ },
+ "data": {
+  "sources": [
+   {
+    "id": "annual_report_2025",
+    "title": "WCAD 2025 Annual Report",
+    "url": "https://www.wcad.org/wp-content/uploads/2025/11/Annual-Report-2025.pdf",
+    "local": "data/raw/Annual-Report-2025.pdf",
+    "retrieved": "2026-08-21",
+    "method": "Manual transcription (pipeline/sources/annual_report_2025_protests.csv), verified against pdfplumber text extraction of the cited pages."
+   },
+   {
+    "id": "certified_values_workbook",
+    "title": "WCAD Certified Values 1999\u20132026 workbook",
+    "url": "https://www.wcad.org/wp-content/uploads/2026/07/Certified-Values-1999-2026.xlsx",
+    "local": "data/raw/Certified-Values-1999-2026.xlsx",
+    "retrieved": "2026-08-21",
+    "method": "Parsed programmatically with openpyxl; one sheet per year, one row per school district."
+   },
+   {
+    "id": "wcad_historical",
+    "title": "WCAD historical data page and certified rolls",
+    "url": "https://www.wcad.org/historical-data/",
+    "retrieved": "2026-08-21",
+    "method": "Context only; the certified-values workbook is linked from this page."
+   },
+   {
+    "id": "wcad_data_downloads",
+    "title": "WCAD data downloads and file layouts",
+    "url": "https://www.wcad.org/data-downloads/",
+    "extra_urls": [
+     "https://documents.wcad.org/DataDownloads/PropertyDataExportFileLayout.pdf",
+     "https://documents.wcad.org/DataDownloads/CertifiedSupplementRollFileLayout.pdf"
+    ],
+    "retrieved": "2026-08-21",
+    "method": "Documentation only (stored in data/raw). The full parcel-level export was not downloaded; aggregate workbook answers the trend question."
+   },
+   {
+    "id": "comptroller_ratio_2024",
+    "title": "Texas Comptroller 2024 Appraisal District Ratio Study \u2014 Williamson CAD (246)",
+    "url": "https://comptroller.texas.gov/auto-data/PT2/ratio-study/2024/2460000001A.php",
+    "local": "data/raw/comptroller-2024-ratio-study-williamson.html",
+    "retrieved": "2026-08-21",
+    "method": "HTML table parsed programmatically; '*' (not calculated) preserved as null."
+   },
+   {
+    "id": "sos_board_duties",
+    "title": "Texas SOS Form 2-68: Acknowledgment of Duties of Member of Appraisal District Board of Directors",
+    "url": "https://www.sos.state.tx.us/elections/forms/pol-sub/2-68f.pdf",
+    "local": "data/raw/sos-2-68f-appraisal-board-duties.pdf",
+    "retrieved": "2026-08-21",
+    "method": "Read for the scope explainer; not a dataset."
+   }
+  ],
+  "assertions": [
+   {
+    "assertion": "owner-filed + agent-filed = total protests (every year)",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "non-online + online + settlement offers = total protests (every year)",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "six property-type categories sum to total protests (every year)",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "ARB value changes + no-change/dismissals = ARB hearings for 2021-2024",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "2025 ARB rows in the annual report do not sum to hearings (2,414 + 2,862 = 5,276 vs 5,283 reported; 7 unexplained)",
+    "kind": "warn",
+    "status": "WARN",
+    "passed": true,
+    "rows": [
+     [
+      "2025",
+      "2414",
+      "2862",
+      "5283",
+      "7"
+     ]
+    ]
+   },
+   {
+    "assertion": "all five years 2021-2025 present with every core metric",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "2024->2025 protest increase is 20,228 (+23.5%)",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "owner + agent increases decompose the total increase exactly",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "certified workbook has every year 1999-2026",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "component sum reconciles exactly to the explicit Market column for 2023-2025 (per district)",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "component sum vs reported Market column differ by >0.01% (other years; surfaced as anomalies, headline uses Market)",
+    "kind": "warn",
+    "status": "WARN",
+    "passed": true,
+    "rows": [
+     [
+      "2022",
+      "SBA",
+      "435335915.0",
+      "447633915.0"
+     ],
+     [
+      "2020",
+      "SGR",
+      "732891099.0",
+      "489038107.0"
+     ],
+     [
+      "2026",
+      "SPF",
+      "87338013.0",
+      "88085264.0"
+     ],
+     [
+      "2021",
+      "STH",
+      "1106308135.0",
+      "906455129.0"
+     ],
+     [
+      "2020",
+      "SJA",
+      "4324468964.0",
+      "2591489795.0"
+     ],
+     [
+      "2026",
+      "SRR",
+      "54094091482.0",
+      "57075085714.0"
+     ],
+     [
+      "2021",
+      "SLE",
+      "12695844631.0",
+      "24833428096.0"
+     ],
+     [
+      "2026",
+      "SLX",
+      "105198705.0",
+      "19774723.0"
+     ],
+     [
+      "2020",
+      "STA",
+      "2404232436.0",
+      "2104232436.0"
+     ],
+     [
+      "2020",
+      "SHU",
+      "5289479537.0",
+      "5308479537.0"
+     ],
+     [
+      "2020",
+      "SGT",
+      "16548904082.0",
+      "16118904082.0"
+     ],
+     [
+      "2022",
+      "SGT",
+      "28267598533.0",
+      "28348184315.0"
+     ]
+    ]
+   },
+   {
+    "assertion": "year sheets that are exact duplicates of the prior year's sheet (2002, 2013 expected)",
+    "kind": "warn",
+    "status": "WARN",
+    "passed": true,
+    "rows": [
+     [
+      "2002",
+      "Every cell in the 2002 sheet is identical to the 2001 sheet; the year appears to be a duplicated sheet in the source workbook."
+     ],
+     [
+      "2013",
+      "Every cell in the 2013 sheet is identical to the 2012 sheet; the year appears to be a duplicated sheet in the source workbook."
+     ]
+    ]
+   },
+   {
+    "assertion": "county total market is positive and no year drops below 50% of the prior year (guards against parse failures)",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   },
+   {
+    "assertion": "ratio study has the three headline classes with the expected sample sizes",
+    "kind": "assert",
+    "status": "PASS",
+    "passed": true,
+    "rows": []
+   }
+  ],
+  "build_date": "2026-08-21",
+  "duckdb_version": "1.3.2",
+  "python_version": "3.12.10"
+ }
+}

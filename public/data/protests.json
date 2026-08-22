@@ -1,0 +1,1302 @@
+{
+ "generated_at": "2026-08-21T23:28:42+00:00",
+ "provenance": {
+  "source_id": "annual_report_2025",
+  "note": "Hand-transcribed; every value verified against PDF text on the cited page at build time."
+ },
+ "data": {
+  "by_year": [
+   {
+    "year": 2021,
+    "notices": 255080,
+    "total_protests": 63220,
+    "owner_filed": 25280,
+    "agent_filed": 37940,
+    "residential": 46966,
+    "commercial": 4321,
+    "bpp": 2611,
+    "land": 9202,
+    "agricultural": 93,
+    "exemptions": 27,
+    "informal_hearings": 48062,
+    "arb_hearings": 3488,
+    "arb_value_change": 1880,
+    "arb_no_change": 1608,
+    "non_online": 42355,
+    "online": 19332,
+    "settlement_offers": 1533,
+    "agent_portal_filings": null
+   },
+   {
+    "year": 2022,
+    "notices": 272015,
+    "total_protests": 80512,
+    "owner_filed": 30834,
+    "agent_filed": 49678,
+    "residential": 61633,
+    "commercial": 4692,
+    "bpp": 2648,
+    "land": 11327,
+    "agricultural": 160,
+    "exemptions": 52,
+    "informal_hearings": 57648,
+    "arb_hearings": 6735,
+    "arb_value_change": 3786,
+    "arb_no_change": 2949,
+    "non_online": 55900,
+    "online": 21496,
+    "settlement_offers": 3116,
+    "agent_portal_filings": null
+   },
+   {
+    "year": 2023,
+    "notices": 287755,
+    "total_protests": 79560,
+    "owner_filed": 22113,
+    "agent_filed": 57447,
+    "residential": 57888,
+    "commercial": 5528,
+    "bpp": 2521,
+    "land": 13353,
+    "agricultural": 201,
+    "exemptions": 69,
+    "informal_hearings": 59545,
+    "arb_hearings": 2523,
+    "arb_value_change": 1498,
+    "arb_no_change": 1025,
+    "non_online": 62531,
+    "online": 15118,
+    "settlement_offers": 1911,
+    "agent_portal_filings": null
+   },
+   {
+    "year": 2024,
+    "notices": 294958,
+    "total_protests": 86190,
+    "owner_filed": 18888,
+    "agent_filed": 67302,
+    "residential": 63987,
+    "commercial": 5824,
+    "bpp": 3107,
+    "land": 12950,
+    "agricultural": 272,
+    "exemptions": 50,
+    "informal_hearings": 64846,
+    "arb_hearings": 2505,
+    "arb_value_change": 1038,
+    "arb_no_change": 1467,
+    "non_online": 71058,
+    "online": 12362,
+    "settlement_offers": 2770,
+    "agent_portal_filings": null
+   },
+   {
+    "year": 2025,
+    "notices": 297248,
+    "total_protests": 106418,
+    "owner_filed": 23624,
+    "agent_filed": 82794,
+    "residential": 84459,
+    "commercial": 6123,
+    "bpp": 3028,
+    "land": 12314,
+    "agricultural": 436,
+    "exemptions": 58,
+    "informal_hearings": 82163,
+    "arb_hearings": 5283,
+    "arb_value_change": 2414,
+    "arb_no_change": 2862,
+    "non_online": 46802,
+    "online": 56691,
+    "settlement_offers": 2925,
+    "agent_portal_filings": 40506
+   }
+  ],
+  "derived": [
+   {
+    "year": 2021,
+    "total_protests": 63220,
+    "protest_to_notice_ratio": 0.24784381370550415,
+    "agent_share": 0.6001265422334704,
+    "owner_share": 0.3998734577665296,
+    "online_share": 0.30578930718127173,
+    "non_online_share": 0.6699620373299588,
+    "settlement_share": 0.024248655488769377,
+    "arb_value_change_share": 0.5389908256880734,
+    "protests_change": null,
+    "protests_change_pct": null,
+    "arb_hearings_change_pct": null,
+    "arb_value_change_change_pct": null,
+    "informal_hearings_per_protest": 0.7602341031319203
+   },
+   {
+    "year": 2022,
+    "total_protests": 80512,
+    "protest_to_notice_ratio": 0.2959836773707332,
+    "agent_share": 0.6170260333863276,
+    "owner_share": 0.3829739666136725,
+    "online_share": 0.2669912559618442,
+    "non_online_share": 0.6943064387917329,
+    "settlement_share": 0.038702305246422895,
+    "arb_value_change_share": 0.5621380846325167,
+    "protests_change": 17292,
+    "protests_change_pct": 0.2735210376463144,
+    "arb_hearings_change_pct": 0.9309059633027523,
+    "arb_value_change_change_pct": 1.0138297872340427,
+    "informal_hearings_per_protest": 0.7160174880763116
+   },
+   {
+    "year": 2023,
+    "total_protests": 79560,
+    "protest_to_notice_ratio": 0.27648520442737745,
+    "agent_share": 0.7220588235294118,
+    "owner_share": 0.27794117647058825,
+    "online_share": 0.1900201106083459,
+    "non_online_share": 0.7859602815485168,
+    "settlement_share": 0.024019607843137256,
+    "arb_value_change_share": 0.5937376139516448,
+    "protests_change": -952,
+    "protests_change_pct": -0.011824324324324342,
+    "arb_hearings_change_pct": -0.6253897550111358,
+    "arb_value_change_change_pct": -0.6043317485472794,
+    "informal_hearings_per_protest": 0.7484288587229764
+   },
+   {
+    "year": 2024,
+    "total_protests": 86190,
+    "protest_to_notice_ratio": 0.2922110944609063,
+    "agent_share": 0.7808562478245736,
+    "owner_share": 0.2191437521754264,
+    "online_share": 0.1434273117531036,
+    "non_online_share": 0.8244343891402715,
+    "settlement_share": 0.0321382991066249,
+    "arb_value_change_share": 0.41437125748502995,
+    "protests_change": 6630,
+    "protests_change_pct": 0.08333333333333326,
+    "arb_hearings_change_pct": -0.007134363852556502,
+    "arb_value_change_change_pct": -0.30707610146862485,
+    "informal_hearings_per_protest": 0.7523610627683026
+   },
+   {
+    "year": 2025,
+    "total_protests": 106418,
+    "protest_to_notice_ratio": 0.3580108192485736,
+    "agent_share": 0.7780074799376046,
+    "owner_share": 0.22199252006239545,
+    "online_share": 0.5327200285665958,
+    "non_online_share": 0.439794019808679,
+    "settlement_share": 0.02748595162472514,
+    "arb_value_change_share": 0.45693734620480786,
+    "protests_change": 20228,
+    "protests_change_pct": 0.2346907993966818,
+    "arb_hearings_change_pct": 1.1089820359281437,
+    "arb_value_change_change_pct": 1.325626204238921,
+    "informal_hearings_per_protest": 0.7720780319118946
+   }
+  ],
+  "change_2024_2025": [
+   {
+    "sort_order": 1,
+    "metric": "total_protests",
+    "label": "Total protests",
+    "v2024": 86190,
+    "v2025": 106418,
+    "change": 20228,
+    "change_pct": 0.23469079939668175,
+    "share_of_total_protest_increase": 1
+   },
+   {
+    "sort_order": 2,
+    "metric": "owner_filed",
+    "label": "Owner-filed protests",
+    "v2024": 18888,
+    "v2025": 23624,
+    "change": 4736,
+    "change_pct": 0.25074121135112243,
+    "share_of_total_protest_increase": 0.23413090765275854
+   },
+   {
+    "sort_order": 3,
+    "metric": "agent_filed",
+    "label": "Agent-filed protests",
+    "v2024": 67302,
+    "v2025": 82794,
+    "change": 15492,
+    "change_pct": 0.23018632432914327,
+    "share_of_total_protest_increase": 0.7658690923472414
+   },
+   {
+    "sort_order": 4,
+    "metric": "notices",
+    "label": "Appraisal notices mailed",
+    "v2024": 294958,
+    "v2025": 297248,
+    "change": 2290,
+    "change_pct": 0.0077638172214349165,
+    "share_of_total_protest_increase": 0.11320941269527388
+   },
+   {
+    "sort_order": 5,
+    "metric": "online",
+    "label": "Online protests",
+    "v2024": 12362,
+    "v2025": 56691,
+    "change": 44329,
+    "change_pct": 3.585908429056787,
+    "share_of_total_protest_increase": 2.1914672730868103
+   },
+   {
+    "sort_order": 6,
+    "metric": "non_online",
+    "label": "Non-online protests",
+    "v2024": 71058,
+    "v2025": 46802,
+    "change": -24256,
+    "change_pct": -0.3413549494778913,
+    "share_of_total_protest_increase": -1.1991299189242635
+   },
+   {
+    "sort_order": 7,
+    "metric": "settlement_offers",
+    "label": "Settlement offers",
+    "v2024": 2770,
+    "v2025": 2925,
+    "change": 155,
+    "change_pct": 0.05595667870036101,
+    "share_of_total_protest_increase": 0.007662645837453036
+   },
+   {
+    "sort_order": 8,
+    "metric": "arb_hearings",
+    "label": "ARB hearings",
+    "v2024": 2505,
+    "v2025": 5283,
+    "change": 2778,
+    "change_pct": 1.1089820359281437,
+    "share_of_total_protest_increase": 0.1373343879770615
+   },
+   {
+    "sort_order": 9,
+    "metric": "arb_value_change",
+    "label": "ARB value-change decisions",
+    "v2024": 1038,
+    "v2025": 2414,
+    "change": 1376,
+    "change_pct": 1.325626204238921,
+    "share_of_total_protest_increase": 0.06802452046667985
+   },
+   {
+    "sort_order": 10,
+    "metric": "arb_no_change",
+    "label": "ARB dismissals / no change",
+    "v2024": 1467,
+    "v2025": 2862,
+    "change": 1395,
+    "change_pct": 0.950920245398773,
+    "share_of_total_protest_increase": 0.06896381253707731
+   },
+   {
+    "sort_order": 11,
+    "metric": "informal_hearings",
+    "label": "Informal hearings",
+    "v2024": 64846,
+    "v2025": 82163,
+    "change": 17317,
+    "change_pct": 0.2670480831508497,
+    "share_of_total_protest_increase": 0.8560905675301562
+   },
+   {
+    "sort_order": 12,
+    "metric": "residential",
+    "label": "Residential protests",
+    "v2024": 63987,
+    "v2025": 84459,
+    "change": 20472,
+    "change_pct": 0.3199399878100239,
+    "share_of_total_protest_increase": 1.012062487640894
+   },
+   {
+    "sort_order": 13,
+    "metric": "commercial",
+    "label": "Commercial protests",
+    "v2024": 5824,
+    "v2025": 6123,
+    "change": 299,
+    "change_pct": 0.05133928571428571,
+    "share_of_total_protest_increase": 0.014781491002570694
+   },
+   {
+    "sort_order": 14,
+    "metric": "bpp",
+    "label": "Business personal property protests",
+    "v2024": 3107,
+    "v2025": 3028,
+    "change": -79,
+    "change_pct": -0.025426456388799486,
+    "share_of_total_protest_increase": -0.00390547755586316
+   },
+   {
+    "sort_order": 15,
+    "metric": "land",
+    "label": "Land protests",
+    "v2024": 12950,
+    "v2025": 12314,
+    "change": -636,
+    "change_pct": -0.04911196911196911,
+    "share_of_total_protest_increase": -0.03144156614593632
+   },
+   {
+    "sort_order": 16,
+    "metric": "agricultural",
+    "label": "Agricultural protests",
+    "v2024": 272,
+    "v2025": 436,
+    "change": 164,
+    "change_pct": 0.6029411764705882,
+    "share_of_total_protest_increase": 0.008107573660272888
+   },
+   {
+    "sort_order": 17,
+    "metric": "exemptions",
+    "label": "Exemption protests",
+    "v2024": 50,
+    "v2025": 58,
+    "change": 8,
+    "change_pct": 0.16,
+    "share_of_total_protest_increase": 0.00039549139806209217
+   }
+  ],
+  "property_type_long": [
+   {
+    "year": 2021,
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "value": 46966,
+    "sort_order": 1,
+    "share": 0.7428978171464726
+   },
+   {
+    "year": 2021,
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "value": 4321,
+    "sort_order": 2,
+    "share": 0.06834862385321101
+   },
+   {
+    "year": 2021,
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "value": 2611,
+    "sort_order": 3,
+    "share": 0.041300221448908575
+   },
+   {
+    "year": 2021,
+    "metric_key": "land",
+    "metric_label": "Land",
+    "value": 9202,
+    "sort_order": 4,
+    "share": 0.14555520404935146
+   },
+   {
+    "year": 2021,
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "value": 93,
+    "sort_order": 5,
+    "share": 0.0014710534640936413
+   },
+   {
+    "year": 2021,
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "value": 27,
+    "sort_order": 6,
+    "share": 0.00042708003796267005
+   },
+   {
+    "year": 2022,
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "value": 61633,
+    "sort_order": 1,
+    "share": 0.7655132154213037
+   },
+   {
+    "year": 2022,
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "value": 4692,
+    "sort_order": 2,
+    "share": 0.05827702702702703
+   },
+   {
+    "year": 2022,
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "value": 2648,
+    "sort_order": 3,
+    "share": 0.03288950715421304
+   },
+   {
+    "year": 2022,
+    "metric_key": "land",
+    "metric_label": "Land",
+    "value": 11327,
+    "sort_order": 4,
+    "share": 0.1406871025437202
+   },
+   {
+    "year": 2022,
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "value": 160,
+    "sort_order": 5,
+    "share": 0.001987281399046105
+   },
+   {
+    "year": 2022,
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "value": 52,
+    "sort_order": 6,
+    "share": 0.0006458664546899841
+   },
+   {
+    "year": 2023,
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "value": 57888,
+    "sort_order": 1,
+    "share": 0.7276018099547511
+   },
+   {
+    "year": 2023,
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "value": 5528,
+    "sort_order": 2,
+    "share": 0.06948215183509301
+   },
+   {
+    "year": 2023,
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "value": 2521,
+    "sort_order": 3,
+    "share": 0.03168677727501257
+   },
+   {
+    "year": 2023,
+    "metric_key": "land",
+    "metric_label": "Land",
+    "value": 13353,
+    "sort_order": 4,
+    "share": 0.16783559577677223
+   },
+   {
+    "year": 2023,
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "value": 201,
+    "sort_order": 5,
+    "share": 0.002526395173453997
+   },
+   {
+    "year": 2023,
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "value": 69,
+    "sort_order": 6,
+    "share": 0.0008672699849170437
+   },
+   {
+    "year": 2024,
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "value": 63987,
+    "sort_order": 1,
+    "share": 0.7423947093630352
+   },
+   {
+    "year": 2024,
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "value": 5824,
+    "sort_order": 2,
+    "share": 0.06757164404223227
+   },
+   {
+    "year": 2024,
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "value": 3107,
+    "sort_order": 3,
+    "share": 0.03604826546003016
+   },
+   {
+    "year": 2024,
+    "metric_key": "land",
+    "metric_label": "Land",
+    "value": 12950,
+    "sort_order": 4,
+    "share": 0.15024944889198283
+   },
+   {
+    "year": 2024,
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "value": 272,
+    "sort_order": 5,
+    "share": 0.003155818540433925
+   },
+   {
+    "year": 2024,
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "value": 50,
+    "sort_order": 6,
+    "share": 0.000580113702285648
+   },
+   {
+    "year": 2025,
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "value": 84459,
+    "sort_order": 1,
+    "share": 0.7936533293239866
+   },
+   {
+    "year": 2025,
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "value": 6123,
+    "sort_order": 2,
+    "share": 0.057537258734424626
+   },
+   {
+    "year": 2025,
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "value": 3028,
+    "sort_order": 3,
+    "share": 0.028453832998177
+   },
+   {
+    "year": 2025,
+    "metric_key": "land",
+    "metric_label": "Land",
+    "value": 12314,
+    "sort_order": 4,
+    "share": 0.11571350711345825
+   },
+   {
+    "year": 2025,
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "value": 436,
+    "sort_order": 5,
+    "share": 0.00409705125072826
+   },
+   {
+    "year": 2025,
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "value": 58,
+    "sort_order": 6,
+    "share": 0.000545020579225319
+   }
+  ],
+  "transcription": [
+   {
+    "metric_key": "notices",
+    "metric_label": "Appraisal notices mailed",
+    "year": "2021",
+    "value": "255080",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "notices",
+    "metric_label": "Appraisal notices mailed",
+    "year": "2022",
+    "value": "272015",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "notices",
+    "metric_label": "Appraisal notices mailed",
+    "year": "2023",
+    "value": "287755",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "notices",
+    "metric_label": "Appraisal notices mailed",
+    "year": "2024",
+    "value": "294958",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "notices",
+    "metric_label": "Appraisal notices mailed",
+    "year": "2025",
+    "value": "297248",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "total_protests",
+    "metric_label": "Total protests",
+    "year": "2021",
+    "value": "63220",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "total_protests",
+    "metric_label": "Total protests",
+    "year": "2022",
+    "value": "80512",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "total_protests",
+    "metric_label": "Total protests",
+    "year": "2023",
+    "value": "79560",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "total_protests",
+    "metric_label": "Total protests",
+    "year": "2024",
+    "value": "86190",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "total_protests",
+    "metric_label": "Total protests",
+    "year": "2025",
+    "value": "106418",
+    "source_page": "23",
+    "source_table": "General Appeal Statistics"
+   },
+   {
+    "metric_key": "owner_filed",
+    "metric_label": "Protests filed by property owners",
+    "year": "2021",
+    "value": "25280",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "owner_filed",
+    "metric_label": "Protests filed by property owners",
+    "year": "2022",
+    "value": "30834",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "owner_filed",
+    "metric_label": "Protests filed by property owners",
+    "year": "2023",
+    "value": "22113",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "owner_filed",
+    "metric_label": "Protests filed by property owners",
+    "year": "2024",
+    "value": "18888",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "owner_filed",
+    "metric_label": "Protests filed by property owners",
+    "year": "2025",
+    "value": "23624",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "agent_filed",
+    "metric_label": "Protests filed by tax agents",
+    "year": "2021",
+    "value": "37940",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "agent_filed",
+    "metric_label": "Protests filed by tax agents",
+    "year": "2022",
+    "value": "49678",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "agent_filed",
+    "metric_label": "Protests filed by tax agents",
+    "year": "2023",
+    "value": "57447",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "agent_filed",
+    "metric_label": "Protests filed by tax agents",
+    "year": "2024",
+    "value": "67302",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "agent_filed",
+    "metric_label": "Protests filed by tax agents",
+    "year": "2025",
+    "value": "82794",
+    "source_page": "23",
+    "source_table": "Protest by Appellant Type"
+   },
+   {
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "year": "2021",
+    "value": "46966",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "year": "2022",
+    "value": "61633",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "year": "2023",
+    "value": "57888",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "year": "2024",
+    "value": "63987",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "residential",
+    "metric_label": "Residential",
+    "year": "2025",
+    "value": "84459",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "year": "2021",
+    "value": "4321",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "year": "2022",
+    "value": "4692",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "year": "2023",
+    "value": "5528",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "year": "2024",
+    "value": "5824",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "commercial",
+    "metric_label": "Commercial",
+    "year": "2025",
+    "value": "6123",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "year": "2021",
+    "value": "2611",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "year": "2022",
+    "value": "2648",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "year": "2023",
+    "value": "2521",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "year": "2024",
+    "value": "3107",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "bpp",
+    "metric_label": "Business personal property",
+    "year": "2025",
+    "value": "3028",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "land",
+    "metric_label": "Land",
+    "year": "2021",
+    "value": "9202",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "land",
+    "metric_label": "Land",
+    "year": "2022",
+    "value": "11327",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "land",
+    "metric_label": "Land",
+    "year": "2023",
+    "value": "13353",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "land",
+    "metric_label": "Land",
+    "year": "2024",
+    "value": "12950",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "land",
+    "metric_label": "Land",
+    "year": "2025",
+    "value": "12314",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "year": "2021",
+    "value": "93",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "year": "2022",
+    "value": "160",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "year": "2023",
+    "value": "201",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "year": "2024",
+    "value": "272",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "agricultural",
+    "metric_label": "Agricultural",
+    "year": "2025",
+    "value": "436",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "year": "2021",
+    "value": "27",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "year": "2022",
+    "value": "52",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "year": "2023",
+    "value": "69",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "year": "2024",
+    "value": "50",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "exemptions",
+    "metric_label": "Exemptions",
+    "year": "2025",
+    "value": "58",
+    "source_page": "23",
+    "source_table": "Protest By Property Type"
+   },
+   {
+    "metric_key": "informal_hearings",
+    "metric_label": "Informal hearings",
+    "year": "2021",
+    "value": "48062",
+    "source_page": "23",
+    "source_table": "Scheduling"
+   },
+   {
+    "metric_key": "informal_hearings",
+    "metric_label": "Informal hearings",
+    "year": "2022",
+    "value": "57648",
+    "source_page": "23",
+    "source_table": "Scheduling"
+   },
+   {
+    "metric_key": "informal_hearings",
+    "metric_label": "Informal hearings",
+    "year": "2023",
+    "value": "59545",
+    "source_page": "23",
+    "source_table": "Scheduling"
+   },
+   {
+    "metric_key": "informal_hearings",
+    "metric_label": "Informal hearings",
+    "year": "2024",
+    "value": "64846",
+    "source_page": "23",
+    "source_table": "Scheduling"
+   },
+   {
+    "metric_key": "informal_hearings",
+    "metric_label": "Informal hearings",
+    "year": "2025",
+    "value": "82163",
+    "source_page": "23",
+    "source_table": "Scheduling"
+   },
+   {
+    "metric_key": "arb_hearings",
+    "metric_label": "ARB hearings",
+    "year": "2021",
+    "value": "3488",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_hearings",
+    "metric_label": "ARB hearings",
+    "year": "2022",
+    "value": "6735",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_hearings",
+    "metric_label": "ARB hearings",
+    "year": "2023",
+    "value": "2523",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_hearings",
+    "metric_label": "ARB hearings",
+    "year": "2024",
+    "value": "2505",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_hearings",
+    "metric_label": "ARB hearings",
+    "year": "2025",
+    "value": "5283",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_value_change",
+    "metric_label": "ARB value change",
+    "year": "2021",
+    "value": "1880",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_value_change",
+    "metric_label": "ARB value change",
+    "year": "2022",
+    "value": "3786",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_value_change",
+    "metric_label": "ARB value change",
+    "year": "2023",
+    "value": "1498",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_value_change",
+    "metric_label": "ARB value change",
+    "year": "2024",
+    "value": "1038",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_value_change",
+    "metric_label": "ARB value change",
+    "year": "2025",
+    "value": "2414",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_no_change",
+    "metric_label": "ARB dismissals / no value change",
+    "year": "2021",
+    "value": "1608",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_no_change",
+    "metric_label": "ARB dismissals / no value change",
+    "year": "2022",
+    "value": "2949",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_no_change",
+    "metric_label": "ARB dismissals / no value change",
+    "year": "2023",
+    "value": "1025",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_no_change",
+    "metric_label": "ARB dismissals / no value change",
+    "year": "2024",
+    "value": "1467",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "arb_no_change",
+    "metric_label": "ARB dismissals / no value change",
+    "year": "2025",
+    "value": "2862",
+    "source_page": "24",
+    "source_table": "Appraisal Review Board (ARB)"
+   },
+   {
+    "metric_key": "non_online",
+    "metric_label": "Non-online protests",
+    "year": "2021",
+    "value": "42355",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "non_online",
+    "metric_label": "Non-online protests",
+    "year": "2022",
+    "value": "55900",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "non_online",
+    "metric_label": "Non-online protests",
+    "year": "2023",
+    "value": "62531",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "non_online",
+    "metric_label": "Non-online protests",
+    "year": "2024",
+    "value": "71058",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "non_online",
+    "metric_label": "Non-online protests",
+    "year": "2025",
+    "value": "46802",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "online",
+    "metric_label": "Online protests",
+    "year": "2021",
+    "value": "19332",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "online",
+    "metric_label": "Online protests",
+    "year": "2022",
+    "value": "21496",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "online",
+    "metric_label": "Online protests",
+    "year": "2023",
+    "value": "15118",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "online",
+    "metric_label": "Online protests",
+    "year": "2024",
+    "value": "12362",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "online",
+    "metric_label": "Online protests",
+    "year": "2025",
+    "value": "56691",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "settlement_offers",
+    "metric_label": "Settlement offers (accepted online)",
+    "year": "2021",
+    "value": "1533",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "settlement_offers",
+    "metric_label": "Settlement offers (accepted online)",
+    "year": "2022",
+    "value": "3116",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "settlement_offers",
+    "metric_label": "Settlement offers (accepted online)",
+    "year": "2023",
+    "value": "1911",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "settlement_offers",
+    "metric_label": "Settlement offers (accepted online)",
+    "year": "2024",
+    "value": "2770",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "settlement_offers",
+    "metric_label": "Settlement offers (accepted online)",
+    "year": "2025",
+    "value": "2925",
+    "source_page": "25",
+    "source_table": "Property Appeals Results"
+   },
+   {
+    "metric_key": "agent_portal_filings",
+    "metric_label": "Protests filed via Agent Portal site",
+    "year": "2025",
+    "value": "40506",
+    "source_page": "26",
+    "source_table": "Website Statistics"
+   }
+  ]
+ }
+}
